@@ -9,3 +9,4 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - yu -- [ims-01-yu](https://editor.p5js.org/leey611/sketches/wseW-x0GP)
+- jiaz -- [ims-01-jiaz] (https://editor.p5js.org/jiaying0822/sketches/jYTEhmWCm)
