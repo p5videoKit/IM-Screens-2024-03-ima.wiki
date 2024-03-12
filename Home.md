@@ -11,3 +11,4 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - yu -- [ims-01-yu](https://editor.p5js.org/leey611/sketches/wseW-x0GP)
 - jiaz -- [ims-01-jiaz](https://editor.p5js.org/jiaying0822/sketches/jYTEhmWCm)
 - chloe -- [ims01 - chloe](https://editor.p5js.org/kg3171/sketches/12H2WCPXU)
+- kara.z -- [ims-01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
