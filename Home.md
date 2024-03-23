@@ -8,7 +8,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 **Week 01 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- yu -- [ims-01-yu](https://editor.p5js.org/leey611/sketches/wseW-x0GP)
+- yu -- [ims-01-yu](https://editor.p5js.org/leey611/sketches/c9qPCNJKe)
 - Jiaz -- [ims-01-Jiaz](https://editor.p5js.org/jiaying0822/sketches/jYTEhmWCm)
 - chloe -- [ims01 - chloe](https://editor.p5js.org/kg3171/sketches/12H2WCPXU)
 - kara.z -- [ims-01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
