@@ -2,7 +2,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 
 ## Week 02 Homework
 
-- find a p5js sketch that tickles your fancy
+- prepare a p5js sketch to display on a big screen
 - [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/02_code.md#homework-week02)
 
 **Week 02 Homework Links**
