@@ -1,1 +1,0 @@
-Polina -- [ims-01-paulineium](https://editor.p5js.org/pk2196/sketches/CHGZXqDjz)
