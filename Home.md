@@ -1,5 +1,14 @@
 Welcome to the IM-Screens-2024-03-ima wiki!
 
+## Week 02 Homework
+
+- find a p5js sketch that tickles your fancy
+- [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/02_code.md#homework-week02)
+
+**Week 02 Homework Links**
+
+- Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
+
 ## Week 01 Homework
 
 - find a p5js sketch that tickles your fancy
