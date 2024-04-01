@@ -8,7 +8,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 **Week 02 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- kara.z [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
+- kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 
 ## Week 01 Homework
 
