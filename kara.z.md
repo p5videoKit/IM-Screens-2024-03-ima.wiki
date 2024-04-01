@@ -25,7 +25,7 @@ kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 > * Automated Scene Updates
 > > * Timed Scene Refresh: To create a dynamic and engaging user experience, I implemented an automatic scene refresh mechanism. Utilizing the millis() function, I set up a system to regenerate the scene every 5 seconds without user interaction. This continuous refresh cycle introduces a sense of liveliness and change to the sketch, keeping the viewer's engagement by presenting new configurations and perspectives.
 > > * Centralized Scene Generation Logic: By encapsulating the scene generation process within a generateNewScene() function, I've streamlined the approach to updating the sketch. This method allows for easy triggering of scene changes, both in response to the timed refresh mechanism and potential user interactions, enhancing the sketch's interactivity and versatility.
-> > * Responsiveness to Window Resizing
-> * Adaptive to Resize Events: Recognizing the importance of maintaining visual coherence across different window sizes, I incorporated a windowResized() function. This function responds to changes in the window dimensions, updating the canvas size and reinitializing the scene accordingly. Such responsiveness ensures that the sketch remains visually appealing and compositionally balanced, even as the display context changes.
+> * Responsiveness to Window Resizing
+> > * Adaptive to Resize Events: Recognizing the importance of maintaining visual coherence across different window sizes, I incorporated a windowResized() function. This function responds to changes in the window dimensions, updating the canvas size and reinitializing the scene accordingly. Such responsiveness ensures that the sketch remains visually appealing and compositionally balanced, even as the display context changes.
 
 
