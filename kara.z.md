@@ -1,1 +1,25 @@
-kara.z -- [ims-01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
+W1
+**Find a sketch that tickles your fancy:**
+kara.z -- [ims01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
+**Comments:**
+* The author utilizes a set of rules for the automated placement of stairs and floors, and enhances the structure with random decorative elements.
+* Key features: 
+> * - Building object that dynamically adjusts its form in response to user interactions (mouse clicks) to trigger the generation of new structures.
+> * - Shader: adapted from https://openprocessing.org/sketch/1605869 to create a distinctive, stylized aesthetic reminiscent of pixel art or early computer graphics in the final render.
+> * - Balance between randomness and structure.
+> * - Challenges conventional notions of space and structure but also invites viewers to imagine the endless possibilities inherent in procedural generation
+
+W2
+**Change the code to make this sketch adaptable to all screen sizes**
+kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
+**Notes:**
+* Dynamic Adaptation to Canvas Size
+* Responsive Canvas Dimensions: I set the canvas width (cw) and height (ch) to automatically match the browser window's dimensions using windowWidth and windowHeight. This change ensures that the sketch scales seamlessly across different devices, maintaining its aesthetic and functional integrity regardless of the display size.
+* Proportional Building Scaling: In the Building class constructor, I adjusted the calculations for the building's dimensions (this.xSize, this.ySize, this.zSize) to be proportional to the canvas size. This approach ensures that the architectural elements of the sketch scale in harmony with the canvas, preserving the intended visual proportions and relationships at any screen size.
+* Automated Scene Updates
+* Timed Scene Refresh: To create a dynamic and engaging user experience, I implemented an automatic scene refresh mechanism. Utilizing the millis() function, I set up a system to regenerate the scene every 5 seconds without user interaction. This continuous refresh cycle introduces a sense of liveliness and change to the sketch, keeping the viewer's engagement by presenting new configurations and perspectives.
+* Centralized Scene Generation Logic: By encapsulating the scene generation process within a generateNewScene() function, I've streamlined the approach to updating the sketch. This method allows for easy triggering of scene changes, both in response to the timed refresh mechanism and potential user interactions, enhancing the sketch's interactivity and versatility.
+* Responsiveness to Window Resizing
+* Adaptive to Resize Events: Recognizing the importance of maintaining visual coherence across different window sizes, I incorporated a windowResized() function. This function responds to changes in the window dimensions, updating the canvas size and reinitializing the scene accordingly. Such responsiveness ensures that the sketch remains visually appealing and compositionally balanced, even as the display context changes.
+
+
