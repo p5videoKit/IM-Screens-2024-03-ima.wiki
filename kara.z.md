@@ -1,13 +1,16 @@
 W1
+
 **Find a sketch that tickles your fancy:**
+
 kara.z -- [ims01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
+
 **Comments:**
-* The author utilizes a set of rules for the automated placement of stairs and floors, and enhances the structure with random decorative elements.
-* Key features: 
-> * - Building object that dynamically adjusts its form in response to user interactions (mouse clicks) to trigger the generation of new structures.
-> * - Shader: adapted from https://openprocessing.org/sketch/1605869 to create a distinctive, stylized aesthetic reminiscent of pixel art or early computer graphics in the final render.
-> * - Balance between randomness and structure.
-> * - Challenges conventional notions of space and structure but also invites viewers to imagine the endless possibilities inherent in procedural generation
+> * The author utilizes a set of rules for the automated placement of stairs and floors, and enhances the structure with random decorative elements.
+> * Key features: 
+> > * - Building object that dynamically adjusts its form in response to user interactions (mouse clicks) to trigger the generation of new structures.
+> > * - Shader: adapted from https://openprocessing.org/sketch/1605869 to create a distinctive, stylized aesthetic reminiscent of pixel art or early computer graphics in the final render.
+> > * - Balance between randomness and structure.
+> > * - Challenges conventional notions of space and structure but also invites viewers to imagine the endless possibilities inherent in procedural generation
 
 W2
 **Change the code to make this sketch adaptable to all screen sizes**
