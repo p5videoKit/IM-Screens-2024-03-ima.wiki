@@ -1,5 +1,14 @@
 Welcome to the IM-Screens-2024-03-ima wiki!
 
+## Week 03 Homework
+
+- sketch that reacts to time
+- [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/03_code.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
+
 ## Week 02 Homework
 
 - prepare a p5js sketch to display on a big screen
@@ -12,7 +21,6 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ambra -- [ims02-Ambra](https://editor.p5js.org/AmbraLiu/sketches/PxVL3E-QU)
 - Ann -- [ims02-ann](https://editor.p5js.org/Anneliselee/sketches/veLxUJ7Pr)
 - chlo. -- [ims02-chlo.](https://editor.p5js.org/kg3171/sketches/IO23zlwZ3)
-
 
 ## Week 01 Homework
 
