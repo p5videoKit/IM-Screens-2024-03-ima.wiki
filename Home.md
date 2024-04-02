@@ -22,6 +22,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - chlo. -- [ims02-chlo.](https://editor.p5js.org/kg3171/sketches/IO23zlwZ3)
 - Jiaz -- [ims02-Jiaz](https://editor.p5js.org/jiaying0822/sketches/HVA8tqvW2)
 - Polina -- [ims02-paulineium](https://editor.p5js.org/pk2196/sketches/IweQ98r2b)
+- yu -- [ims02-yu](https://editor.p5js.org/leey611/sketches/T5zVm6jEl)
 
 ## Week 01 Homework
 
