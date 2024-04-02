@@ -3,7 +3,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 ## Week 03 Homework
 
 - sketch that reacts to time
-- [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/03_code.md#homework-week03)
+- [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/03_time.md#homework-week03)
 
 **Week 03 Homework Links**
 
