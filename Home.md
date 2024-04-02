@@ -11,6 +11,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 - Ambra -- [ims02-Ambra](https://editor.p5js.org/AmbraLiu/sketches/PxVL3E-QU)
 - Ann -- [ims02-ann](https://editor.p5js.org/Anneliselee/sketches/veLxUJ7Pr)
+- chlo. -- [ims02-chlo.](https://editor.p5js.org/kg3171/sketches/IO23zlwZ3)
 
 
 ## Week 01 Homework
