@@ -6,7 +6,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 
 **Week 03 Homework Links**
 
-- Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
+- Your NickName -- [Title of homework](Link to your homework sketch named ims03-nickname)
 
 ## Week 02 Homework
 
