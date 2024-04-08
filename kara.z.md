@@ -30,10 +30,10 @@ kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 
 W3
 
-*Configurative Data*
+**Configurative Data**
 
 kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 
-*Github Page Link:* [Link](https://karakkzzk.github.io/ims03--kara.z/)
+**Github Page Link:** [Link](https://karakkzzk.github.io/ims03--kara.z/)
 
 
