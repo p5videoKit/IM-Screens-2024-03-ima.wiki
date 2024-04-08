@@ -36,4 +36,12 @@ kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 
 **Github Page Link:** [Link](https://karakkzzk.github.io/ims03--kara.z/)
 
+**Comments:**
 
+> * This modified sketch is an intriguing expansion on the original "Event Horizon" by KomaTebe, enhancing interactivity and adaptability through several key modifications. Here's a breakdown of the changes you've made and their implications on the sketch's functionality and user experience:
+> * Dynamic Canvas Sizing
+> > * By setting the canvas size to windowWidth and windowHeight, you've made the sketch responsive to the browser window's dimensions. This ensures that the visual experience is optimized across different devices and screen sizes, a significant enhancement over a static canvas size. The windowResized() function further improves this by dynamically adjusting the canvas size as the browser window changes, maintaining the sketch's integrity throughout user interaction.
+> * Date-Based Visual Variation
+> > * Integrating the current date into the sketch's visual output introduces a dynamic element that changes daily. By using the day, month, and year to influence the background color and rotation speed, the sketch presents a unique experience each day. This temporal element adds a layer of depth, making each interaction with the sketch not just responsive to screen size but also to time.
+> * Fullscreen Interactivity
+> > * The addition of a fullscreen toggle button significantly enhances user engagement with the sketch. By allowing users to switch between fullscreen and windowed modes, you provide a more immersive experience. This feature is particularly impactful for visual sketches like this one, where the scale of the visuals can dramatically affect the viewer's experience. The button's dynamic label change ("Full Screen" / "Windowed") based on the fullscreen state is a thoughtful touch, improving the UI's intuitiveness.
