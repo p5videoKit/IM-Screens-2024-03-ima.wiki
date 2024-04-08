@@ -28,4 +28,12 @@ kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 > * Responsiveness to Window Resizing
 > > * Adaptive to Resize Events: Recognizing the importance of maintaining visual coherence across different window sizes, I incorporated a windowResized() function. This function responds to changes in the window dimensions, updating the canvas size and reinitializing the scene accordingly. Such responsiveness ensures that the sketch remains visually appealing and compositionally balanced, even as the display context changes.
 
+W3
+
+*Configurative Data*
+
+kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
+
+*Github Page Link:* [Link](https://karakkzzk.github.io/ims03--kara.z/)
+
 
