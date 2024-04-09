@@ -1,4 +1,4 @@
-## Welcome to the IM-Screens-2024-03-ima wiki!
+Welcome to the IM-Screens-2024-03-ima wiki!
 
 ## Week 04 Homework
 
