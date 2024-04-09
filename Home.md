@@ -22,6 +22,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ambra -- [ims03-Ambra](https://editor.p5js.org/AmbraLiu/sketches/Zcv2qHj_6)
 - chlo. -- [ims03-chlo.](https://editor.p5js.org/kg3171/sketches/01Twqt8Ct)
 - Jiaz -- [ims03-Jiaz](https://editor.p5js.org/jiaying0822/sketches/Ym5U14iSN)
+I was running into the problem where when I make the sketch fullscreen, the position of the slider will shifts and I didn't really know how to make it so that it wouldn't shift.
 
 ## Week 02 Homework
 
