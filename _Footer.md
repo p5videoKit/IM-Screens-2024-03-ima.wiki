@@ -1,2 +1,0 @@
-Homework ims01:
-
