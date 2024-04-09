@@ -18,7 +18,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 - Ann -- [ims03-ann](https://editor.p5js.org/Anneliselee/sketches/YYfYXuVRy)
 - Isadora -- [im03-Isadora](https://editor.p5js.org/imf5487/sketches/TGbYD1IF4)
-- yu -- [ims03-yu](https://leey611.github.io/p5mirror-leey611/p5projects/ims03-yu-jtoE5kFtT/?v=1)
+- yu -- [ims03-yu](https://editor.p5js.org/leey611/sketches/jtoE5kFtT)
 - Ambra -- [ims03-Ambra](https://editor.p5js.org/AmbraLiu/sketches/Zcv2qHj_6)
 - chlo. -- [ims03-chlo.](https://editor.p5js.org/kg3171/sketches/01Twqt8Ct)
 - Jiaz -- [ims03-Jiaz](https://editor.p5js.org/jiaying0822/sketches/Ym5U14iSN)
