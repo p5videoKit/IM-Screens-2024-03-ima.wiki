@@ -77,15 +77,28 @@ My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
 > * Addition of Direct Photo Saving Option:
 > > * To simplify the process of saving images, I added a 'Save Photo' button. This explicit control makes it straightforward for users to save their creations, improving the application's usability by making key functionalities more accessible.
 
-Questions: 
+> Questions: 
+* How are photos shared between users? Is there a server-side component or a peer-to-peer mechanism in place? How does the `dbase_group_observe` function facilitate the sharing of photo data?
+* What is the role of the Firebase database?
+* How does `dbase_group_observe` work? Firebase is used for real-time data syncing? How exactly is Firebase integrated, and how does it manage the state across different devices?
+* How are photo lists managed and updated? What is the logic for maintaining the order of photos, and how is the maximum number of photos enforced?
 
 ## **Feedback via p5VideoKit issues:**
+* **User Interface Clarity:** Some clearer navigation cues might be needed to better accommodate new users. 
+* **More examples & Description of Effects:** Incorporating more examples and providing detailed descriptions of each effect can greatly enhance the learning experience. Detailed descriptions for each effect can help users understand what each function does, how it can be applied, and any dependencies or limitations it might have.
+
 
 ## **A brief summary of the past 4 weeks**
+
 **New Techs**
+
 One of the most exciting aspects of the course has been the introduction to the p5videoKit. Learning how to use p5videoKit, along with the p5moLibrary for cloud storage, and p5moExamples, has greatly expanded my understanding of how interactive and reactive art can be crafted and displayed on various screen forms.
+
 **More Advanced Coding**
+
 This course pushed me to not only refresh those skills but also to significantly expand them. The transition from using the p5.js editor to more advanced environments like VS Code, and integrating Git and Node.js into my workflow, was initially daunting. However, these tools have drastically improved my efficiency and confidence in handling larger projects.
+
 **Applications**
+
 Beyond the technical skills, these weeks have broadened my perspective on the potential applications of interactive screens. The idea of creating installations that can engage the public in real-time, transforming passive observers into active participants, is incredibly inspiring. This has sparked numerous ideas for future projects, particularly in how such technologies can be used for educational and social initiatives.
 
