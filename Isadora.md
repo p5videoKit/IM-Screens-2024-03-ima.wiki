@@ -3,7 +3,6 @@ Isadora's page! <3
 Homework ims01 - Isadora:
 
 sketch link: https://editor.p5js.org/imf5487/sketches/cpZEbWnnf
-
 I was not enrolled in this course yet so I did it the week after when I was enrolled. It was fun looking for sketches but in the end I chose this one because I enjoyed how you can interact by adding triangles as well and they would go in the direction you placed. I started to think if there was a way to change the shape from triangles or squares or circles and with my professor and classmates suggestions, I thought it would indeed be cool if the triangles could move in directions on their own without the addition of moving the mouse. I would have a figure out how to code that though. 
 
 Homework ims02 - Isadora:
