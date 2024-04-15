@@ -54,6 +54,13 @@ W4
 **Optional_Change a p5 Video Library Effect:**
 
 My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
+Comments:
+* Introduction of Additional Visual Effects:
+    * In the original setup, the application featured only a slit-scan effect. To expand the visual capabilities and creative possibilities, I added two new effects: 'Pixel-Grid' and 'Mo-Pix-Chip-Grid'. These additions offer users a wider range of options for manipulating visual content, thereby enhancing the application's appeal and usability.
+* Improved User Interface with Explicit Control Buttons:
+    * The original code included minimal control mechanisms. I introduced separate buttons for each visual effect—'Slit-Scan', 'Pixel-Grid', and 'Mo-Pix-Chip-Grid'. This design choice was made to make the interface more user-friendly and intuitive, as users can now easily understand and control what effect they are applying.
+* Addition of Direct Photo Saving Option:
+    * To simplify the process of saving images, I added a 'Save Photo' button. This explicit control makes it straightforward for users to save their creations, improving the application's usability by making key functionalities more accessible.
 
 Questions: 
 
