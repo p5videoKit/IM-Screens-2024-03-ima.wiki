@@ -45,3 +45,19 @@ kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 > > * Integrating the current date into the sketch's visual output introduces a dynamic element that changes daily. By using the day, month, and year to influence the background color and rotation speed, the sketch presents a unique experience each day. This temporal element adds a layer of depth, making each interaction with the sketch not just responsive to screen size but also to time.
 > * Fullscreen Interactivity
 > > * The addition of a fullscreen toggle button significantly enhances user engagement with the sketch. By allowing users to switch between fullscreen and windowed modes, you provide a more immersive experience. This feature is particularly impactful for visual sketches like this one, where the scale of the visuals can dramatically affect the viewer's experience. The button's dynamic label change ("Full Screen" / "Windowed") based on the fullscreen state is a thoughtful touch, improving the UI's intuitiveness.
+
+W4
+
+**Final project proposal:**
+
+
+**Optional_Change a p5 Video Library Effect:**
+
+My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
+
+Questions: 
+
+**Feedback via p5VideoKit issues:**
+
+
+
