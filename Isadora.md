@@ -3,14 +3,19 @@ Isadora's page! <3
 Homework ims01 - Isadora:
 
 sketch link: https://editor.p5js.org/imf5487/sketches/cpZEbWnnf
+
 I was not enrolled in this course yet so I did it the week after when I was enrolled. It was fun looking for sketches but in the end I chose this one because I enjoyed how you can interact by adding triangles as well and they would go in the direction you placed. I started to think if there was a way to change the shape from triangles or squares or circles and with my professor and classmates suggestions, I thought it would indeed be cool if the triangles could move in directions on their own without the addition of moving the mouse. I would have a figure out how to code that though. 
 
 Homework ims02 - Isadora:
+
 sketch link: https://editor.p5js.org/imf5487/sketches/9Y4-HpXAu
+
 This week we were just to make small edits on a sketch we had done before or the one handed in last week. This is actually my first class joining so I was a little confused on what to do. Using the sketch it found for my previous homework, I played around with the code and resized the sketch before making it full screen. I made it so when you touch the screen where the sketch is playing it becomes full screen but I also saw that you can make a button to make the sketch full screen as well. It's really interesting how you can have different ways of expressing something. Even after class, I'm going to keep playing around with the code to make it so the code doesn't have a be interactive in case someone doesn't have a mouse. 
 
 Homework ims03 - Isadora:
+
 sketch link: https://editor.p5js.org/imf5487/sketches/TGbYD1IF4
+
 This week I used a different sketch from the previous two homework. It's also interactive but this time you can draw and it makes a design based on what was drawn. I made some adjustments to the original code by changing the color, making it be full screen and also allowing the background to change color by using a change background button. It did take me a bit to figure out how to make it but eventually I did it and it's really rewarding. I did have a small issue with making the sketch full screen but it turns out it was because I forgot to resize it so I had to go back and add that. I was suggested to make it so the sketch isn't only interactive but can also move on it's own. I think that's a good idea so I'm going to try to do that. I also want to make it so the background can change to only three colors and not random colors like it is now. 
 
 Homework ims04 - Isadora:
