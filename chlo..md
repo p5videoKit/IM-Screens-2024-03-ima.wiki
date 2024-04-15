@@ -30,3 +30,20 @@ Geometry: creating movement of the rectangles
 Interactive Resizing: The sketch responds to window resizing events, adapting the canvas size and recalculating dimensions to maintain the visual integrity of the artwork.
 
 Color Schemes: The code uses predefined color palettes to fill the shapes, contributing to the aesthetic diversity and visual appeal of the generated pattern.
+
+----------------------------------------------------
+## Week 3
+
+**Data**
+
+[ims03-chlo.](https://editor.p5js.org/kg3171/sketches/01Twqt8Ct)
+
+Description/Comments:
+
+This code creates a dynamic, interactive visual art piece in p5.js, where 200 circular shapes ("clips") are animated against a black background, continuously moving randomly while smoothly transitioning through a predefined array of colors. The colors change more rapidly every few seconds, creating a visually engaging effect. The clips exhibit a pulsing behavior by gradually increasing and then resetting their transparency, adding depth to the visualization.
+
+fullscreen: added a full-screen button at the bottom that enables the sketch to enter full screen when pressed
+
+data: focuses in on the seconds and changes the color every second & grabs random color in the color array to change the sketch's color
+
+canvas: canvas is set to windowWidth and window height which allows it to fit in any size window
