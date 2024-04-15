@@ -77,7 +77,7 @@ My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
 > * Addition of Direct Photo Saving Option:
 > > * To simplify the process of saving images, I added a 'Save Photo' button. This explicit control makes it straightforward for users to save their creations, improving the application's usability by making key functionalities more accessible.
 
-> Questions: 
+Questions: 
 * How are photos shared between users? Is there a server-side component or a peer-to-peer mechanism in place? How does the `dbase_group_observe` function facilitate the sharing of photo data?
 * What is the role of the Firebase database?
 * How does `dbase_group_observe` work? Firebase is used for real-time data syncing? How exactly is Firebase integrated, and how does it manage the state across different devices?
