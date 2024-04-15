@@ -52,8 +52,9 @@ W4
 
 
 **Optional_Change a p5 Video Library Effect:**
-
+Original: [p5moExamples photo booth 70](https://editor.p5js.org/jht9629-nyu/sketches/5VKqK34Ps)
 My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
+
 Comments:
 * Introduction of Additional Visual Effects:
     * In the original setup, the application featured only a slit-scan effect. To expand the visual capabilities and creative possibilities, I added two new effects: 'Pixel-Grid' and 'Mo-Pix-Chip-Grid'. These additions offer users a wider range of options for manipulating visual content, thereby enhancing the application's appeal and usability.
