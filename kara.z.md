@@ -1,6 +1,6 @@
 # W1
 
-**Find a sketch that tickles your fancy:**
+## **Find a sketch that tickles your fancy:**
 
 kara.z -- [ims01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
 
@@ -14,7 +14,7 @@ kara.z -- [ims01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
 
 # W2
 
-**Change the code to make this sketch adaptable to all screen sizes**
+## **Change the code to make this sketch adaptable to all screen sizes**
 
 kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 
@@ -30,7 +30,7 @@ kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 
 # W3
 
-**Configurative Data**
+## **Configurative Data**
 
 kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 
@@ -48,10 +48,22 @@ kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 
 # W4
 
-**Final project proposal:**
+## **Final project proposal:**
+**Final Project Proposal: Redesigning and Enhancing the User Interface of p5VideoKit Demo Page**
+* Introduction
+* * The p5VideoKit demo page is a valuable tool for those interested in exploring video manipulation and interactive media within a web-based environment. However, the current user interface (UI) lacks intuitive design and accessibility, which can deter users from fully engaging with the tool. This project aims to redesign the UI to be more user-friendly and to implement coding enhancements that improve functionality and user experience.
+* Objectives
+* * Enhance Usability: Redesign the interface to be more intuitive and accessible for users of varying expertise levels in programming and interactive media.
+* * Improve Aesthetics: Update the visual design elements to make the interface appealing and modern while ensuring responsiveness across different devices.
+* * Increase Functionality: Implement additional features such as custom presets, more control sliders, and interactive tutorials that guide new users through the tool’s capabilities.
+* Methodology
+* * Research: Conduct a survey to gather feedback on the current UI and identify user needs and preferences.
+* * Design: Create wireframes and mockups of the redesigned interface for initial testing and feedback.
+* * Development: Code the new UI using a combination of HTML, CSS, and JavaScript. Integrate any backend changes needed to support new features.
+* * Testing: Perform usability testing with potential users, gather feedback, and refine the design and functionality accordingly.
+* * Deployment: Launch the updated website on a test server before final deployment to ensure stability and performance.
 
-
-**Optional_Change a p5 Video Library Effect:**
+## **Optional_Change a p5 Video Library Effect:**
 
 Original: [p5moExamples photo booth 70](https://editor.p5js.org/jht9629-nyu/sketches/5VKqK34Ps)
 
@@ -67,7 +79,7 @@ My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
 
 Questions: 
 
-**Feedback via p5VideoKit issues:**
+## **Feedback via p5VideoKit issues:**
 
 
 
