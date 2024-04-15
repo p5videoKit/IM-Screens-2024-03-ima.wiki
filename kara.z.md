@@ -81,5 +81,11 @@ Questions:
 
 ## **Feedback via p5VideoKit issues:**
 
-
+## **A brief summary of the past 4 weeks**
+**New Techs**
+One of the most exciting aspects of the course has been the introduction to the p5videoKit. Learning how to use p5videoKit, along with the p5moLibrary for cloud storage, and p5moExamples, has greatly expanded my understanding of how interactive and reactive art can be crafted and displayed on various screen forms.
+**More Advanced Coding**
+This course pushed me to not only refresh those skills but also to significantly expand them. The transition from using the p5.js editor to more advanced environments like VS Code, and integrating Git and Node.js into my workflow, was initially daunting. However, these tools have drastically improved my efficiency and confidence in handling larger projects.
+**Applications**
+Beyond the technical skills, these weeks have broadened my perspective on the potential applications of interactive screens. The idea of creating installations that can engage the public in real-time, transforming passive observers into active participants, is incredibly inspiring. This has sparked numerous ideas for future projects, particularly in how such technologies can be used for educational and social initiatives.
 
