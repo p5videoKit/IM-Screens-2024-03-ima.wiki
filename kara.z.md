@@ -1,4 +1,4 @@
-W1
+# W1
 
 **Find a sketch that tickles your fancy:**
 
@@ -12,7 +12,7 @@ kara.z -- [ims01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
 > > * - Balance between randomness and structure.
 > > * - Challenges conventional notions of space and structure but also invites viewers to imagine the endless possibilities inherent in procedural generation
 
-W2
+# W2
 
 **Change the code to make this sketch adaptable to all screen sizes**
 
@@ -28,7 +28,7 @@ kara.z -- [ims02-kara.z](https://editor.p5js.org/karakkzzk/sketches/OcjJ4foZE)
 > * Responsiveness to Window Resizing
 > > * Adaptive to Resize Events: Recognizing the importance of maintaining visual coherence across different window sizes, I incorporated a windowResized() function. This function responds to changes in the window dimensions, updating the canvas size and reinitializing the scene accordingly. Such responsiveness ensures that the sketch remains visually appealing and compositionally balanced, even as the display context changes.
 
-W3
+# W3
 
 **Configurative Data**
 
@@ -46,7 +46,7 @@ kara.z -- [ims03-kara.z](https://editor.p5js.org/karakkzzk/sketches/Mtdn3z1CO)
 > * Fullscreen Interactivity
 > > * The addition of a fullscreen toggle button significantly enhances user engagement with the sketch. By allowing users to switch between fullscreen and windowed modes, you provide a more immersive experience. This feature is particularly impactful for visual sketches like this one, where the scale of the visuals can dramatically affect the viewer's experience. The button's dynamic label change ("Full Screen" / "Windowed") based on the fullscreen state is a thoughtful touch, improving the UI's intuitiveness.
 
-W4
+# W4
 
 **Final project proposal:**
 
@@ -57,13 +57,13 @@ Original: [p5moExamples photo booth 70](https://editor.p5js.org/jht9629-nyu/sket
 
 My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
 
-Comments:
-* Introduction of Additional Visual Effects:
-    * In the original setup, the application featured only a slit-scan effect. To expand the visual capabilities and creative possibilities, I added two new effects: 'Pixel-Grid' and 'Mo-Pix-Chip-Grid'. These additions offer users a wider range of options for manipulating visual content, thereby enhancing the application's appeal and usability.
-* Improved User Interface with Explicit Control Buttons:
-    * The original code included minimal control mechanisms. I introduced separate buttons for each visual effect—'Slit-Scan', 'Pixel-Grid', and 'Mo-Pix-Chip-Grid'. This design choice was made to make the interface more user-friendly and intuitive, as users can now easily understand and control what effect they are applying.
-* Addition of Direct Photo Saving Option:
-    * To simplify the process of saving images, I added a 'Save Photo' button. This explicit control makes it straightforward for users to save their creations, improving the application's usability by making key functionalities more accessible.
+> Comments:
+> * Introduction of Additional Visual Effects:
+> > * In the original setup, the application featured only a slit-scan effect. To expand the visual capabilities and creative possibilities, I added two new effects: 'Pixel-Grid' and 'Mo-Pix-Chip-Grid'. These additions offer users a wider range of options for manipulating visual content, thereby enhancing the application's appeal and usability.
+> * Improved User Interface with Explicit Control Buttons:
+> > * The original code included minimal control mechanisms. I introduced separate buttons for each visual effect—'Slit-Scan', 'Pixel-Grid', and 'Mo-Pix-Chip-Grid'. This design choice was made to make the interface more user-friendly and intuitive, as users can now easily understand and control what effect they are applying.
+> * Addition of Direct Photo Saving Option:
+> > * To simplify the process of saving images, I added a 'Save Photo' button. This explicit control makes it straightforward for users to save their creations, improving the application's usability by making key functionalities more accessible.
 
 Questions: 
 
