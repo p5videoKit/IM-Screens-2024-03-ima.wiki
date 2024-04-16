@@ -59,5 +59,9 @@ For my final project, I’m thinking of creating an interactive photo booth proj
 
 Plans:
 
-I would say that my plans for this project would be to first develop a basic photo booth like the ones that you would find out in the world. After I have the basic code for my sketch, I will work on adding more details and functionalities. Finally, I hope to experiment with different interactive forms using webcams potentially. 
+I would say that my plans for this project would be to first develop a basic photo booth like the ones that you would find in the world. After I have the basic code for my sketch, I will work on adding more details and functionalities. Finally, I hope to experiment with different interactive forms using webcams potentially. 
+
+**Brief Summary of 4 weeks**
+Throughout the weeks so far in IMS, I was able to dive deeper into the use of p5, whether that includes the video kit or the p5moLibrary. These few weeks allowed me to understand not just the surface of p5 where we write the code, but all the other possibilities that contribute to it. Additionally, not just p5js itself, we are also taught how to send our work on bigger screens. I had always been curious about the process behind this and was glad to get the opportunity to finally experience it myself. After learning all these new skills, I now have a wider range of possibilities for my projects in the future as I can utilize them. 
+
 
