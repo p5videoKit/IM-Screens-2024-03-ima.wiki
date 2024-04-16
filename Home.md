@@ -1,5 +1,11 @@
 Welcome to the IM-Screens-2024-03-ima wiki!
 
+## Week 05 Homework
+
+- status [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/05_proposal.md#homework-week05)
+
+**Week 05 Homework Links**
+
 ## Week 04 Homework
 
 - video and cloud data [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/04_video.md#homework-week04)
@@ -25,7 +31,6 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ambra -- [ims03-Ambra](https://editor.p5js.org/AmbraLiu/sketches/Zcv2qHj_6)
 - chlo. -- [ims03-chlo.](https://editor.p5js.org/kg3171/sketches/01Twqt8Ct)
 - Jiaz -- [ims03-Jiaz](https://editor.p5js.org/jiaying0822/sketches/Ym5U14iSN)
-
 
 ## Week 02 Homework
 
