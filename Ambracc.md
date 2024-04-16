@@ -37,6 +37,16 @@ I added the Screen change action and color change action. It still takes some ti
 
 I hope to use p5 to achieve the effect of converting the picture into emoji. According to Shader using Webcam, the main colors in the screen can be identified, and different colors will correspond to emojis of the same color, which are presented in the form of pixel blocks, just like the effect of Chinese characters in Mandarinizer.
 
-* Problems 
+* Technology
+
+1. Inplement shaders to textures, and textures to emojis. 
+2. Pixel blocks convert to emojis
+3. Emojis are grouped by colors, the color of the emoji needs to respond to the textures. 
+4. One color can refer to different emojis, need to arrange them regularly.
+5. Adoptable to phone.
+5. Extra abilities, as the example from Mandarinizer, it can "mirror", convert the camera, take a picture, change the screen size, and change different color modes. I hope that my project can change the mode of different emoji styles. I will group different emojis for different mode.
+
+
+
 
 
