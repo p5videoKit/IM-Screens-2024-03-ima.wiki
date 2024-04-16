@@ -67,5 +67,5 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - kara.z -- [ims-01-kara.z](https://editor.p5js.org/karakkzzk/sketches/LYvffn-eM)
 - Ann -- [ims-01-Ann](https://editor.p5js.org/Anneliselee/sketches/8mZlG2q63)
 - Ambra -- [ims-01-Ambra](https://editor.p5js.org/AmbraLiu/sketches/SGlTzbJ6R)
-- Polina -- [ims-01-paulineium](https://editor.p5js.org/pk2196/sketches/CHGZXqDjz)
+- Polina -- [ims01-paulineium](https://editor.p5js.org/pk2196/sketches/CHGZXqDjz)
 - Isadora -- [ims01-Isadora](https://editor.p5js.org/imf5487/sketches/cpZEbWnnf)
