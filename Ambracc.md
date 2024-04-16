@@ -1,6 +1,6 @@
-### Week 1
+## Week 1
 
-## "Find a p5js sketch that tickles your fancy"
+###  "Find a p5js sketch that tickles your fancy"
 
 [ims-01-Ambra](https://editor.p5js.org/AmbraLiu/sketches/SGlTzbJ6R)
 
