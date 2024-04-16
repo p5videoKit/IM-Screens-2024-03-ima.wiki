@@ -30,7 +30,9 @@ For this week’s sketch, I found this sketch of a monkey typewriting on a lapto
 # Week 4
 **video and cloud data**
 
+**Final Project Idea**: 
+
 For my final project I hope to develop a digital journal where I and/or my users can upload and take pictures or videos of some of their favorite memories and have a space to write about that memory just like how one would for an actual journal. I might want to explore different filters or interactions where the user can place stickers and decorations around the image of their choice by clicking on the screen. I am also thinking that with every new image or video addition, it will update the current video that is playing on the screen, which will essentially be a video of the current collection transitioning into the next image/video (something like a slideshow that will be looped?)
 
-In terms of plans, I would like to first have a sketch of how I would like the user interface to look and also take a look at similar examples that others might have done and trying to build a prototype of the basic idea by next week. 
+In terms of plans, I would like to first have a sketch of how I would like the user interface to look and also take a look at similar examples that others might have done and trying to build a prototype of the basic idea by next week. I would also like to get some user testing and feedback once I have most of the project done so I can make some tweaks and changes. 
 
