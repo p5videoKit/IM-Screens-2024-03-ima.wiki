@@ -16,6 +16,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims04-nickname.)
 - kara.z -- [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
+- kara.z -- [ims04-kara.z_ver2](https://editor.p5js.org/karakkzzk/sketches/tqrzTfi_7)
 - chlo. -- [ims04-chlo.](https://editor.p5js.org/kg3171/sketches/4sp9J0yL-f)
 - Polina -- [ims04-paulineium](https://editor.p5js.org/pk2196/sketches/yO5ecOz8m)
 - Ann -- [ims04-ann](https://editor.p5js.org/Anneliselee/sketches/jbAN-fULr)
