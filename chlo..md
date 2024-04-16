@@ -61,6 +61,12 @@ Plans:
 
 I would say that my plans for this project would be to first develop a basic photo booth like the ones that you would find in the world. After I have the basic code for my sketch, I will work on adding more details and functionalities. Finally, I hope to experiment with different interactive forms using webcams potentially. 
 
+**Optional: Build on the p5moExamples**
+
+Updated Link: [ims04-chlo.](https://editor.p5js.org/kg3171/sketches/4sp9J0yL-f)
+
+I decided to choose the photo booth 70 example to work off of. In the code, I first added a button where the user could experience big and small screens as they press the full-screen button. Additionally, the code originally only had the image saved to the canvas. As an improvement, I also created a button so that once it is pressed, the image would directly save onto the computer. This allows for users to not have to take screenshots every time they want to take a picture of the screen.
+
 **Brief Summary of 4 weeks:**
 Throughout the weeks so far in IMS, I was able to dive deeper into the use of p5, whether that includes the video kit or the p5moLibrary. These few weeks allowed me to understand not just the surface of p5 where we write the code, but all the other possibilities that contribute to it. Additionally, not just p5js itself, we are also taught how to send our work on bigger screens. I had always been curious about the process behind this and was glad to get the opportunity to finally experience it myself. After learning all these new skills, I now have a wider range of possibilities for my projects in the future as I can utilize them. 
 
