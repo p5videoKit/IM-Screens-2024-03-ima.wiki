@@ -4,6 +4,8 @@
 
 Notes on my experience: Since the sketch that I found from week 01 had a user interaction element, I made a new one myself that didn't have any interaction and could easily be displayed on a screen. The sketch draws five shapes that move around the canvas, bouncing off its edges and changing colors upon each collision. I'm using windowWidth and windowHeight to set up the drawing canvas to fill the entire browser window, as well as fullscreen() which attempts to enter fullscreen mode, making the canvas cover the whole screen. However I am getting an error on the line where I use the function: 🌸 p5.js says: [sketch.js, line 3] An error with message "Permissions check failed" occurred inside the p5js library when fullscreen was called. If not stated otherwise, it might be an issue with the arguments passed to fullscreen. (http://p5js.org/reference/#/p5/fullscreen)
 
+Week 03 -- [ims03-paulineium](https://editor.p5js.org/pk2196/sketches/mfF-qYkEJ)
+
 ### **Week 04 -- Final Project Proposal** 🧚‍♀️
 
 "Interactive Particle System Designer." Allowing users to create and manipulate dynamic particle systems in real-time, offering an immersive visual experience on a large scale. 
