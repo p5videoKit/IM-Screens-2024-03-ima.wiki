@@ -47,3 +47,17 @@ fullscreen: added a full-screen button at the bottom that enables the sketch to 
 data: focuses in on the seconds and changes the color every second & grabs random color in the color array to change the sketch's color
 
 canvas: canvas is set to windowWidth and window height which allows it to fit in any size window
+
+----------------------------------------------------
+## Week 4
+
+**Final Proposal**
+
+Concept: 
+
+For my final project, I’m thinking of creating an interactive photo booth project that leverages p5.js to transform traditional photo booth experiences with digital enhancements and touchless interactions. I would hope to explore the concept revolving around gesture recognition technology, allowing users to control photo captures and filter selections through simple hand gestures—such as a wave to snap a photo or specific motions to switch filters. The booth would feature dynamic filters linked to these gestures; for example, a thumbs-up might activate a bright, joyful filter, while user movements could animate the background, creating visually engaging effects that integrate into the photos. Designed to accommodate multiple users, the booth would enable collaborative interactions, allowing individuals to jointly control settings and choose filters. To assist users, the system would provide visual and auditory feedback to indicate recognized gestures and confirm actions taken. Users could personalize their experience by selecting themes that adjust the available filters and backgrounds, making each session unique. The proposed booth would also include easy social sharing options and be accessible to all users, with high-contrast visuals for the visually impaired and simplified gesture options for those with limited mobility. Real-time photo editing capabilities would allow for on-the-fly adjustments before finalizing images. To increase engagement, the booth would incorporate gamification elements, rewarding users for using various features with points redeemable for digital content or physical prints. This project aims to blend technology, creativity, and interactive design, offering a unique, fun, and innovative way for users to capture and share memories, all through the capabilities of p5.js.
+
+Plans:
+
+I would say that my plans for this project would be to first develop a basic photo booth like the ones that you would find out in the world. After I have the basic code for my sketch, I will work on adding more details and functionalities. Finally, I hope to experiment with different interactive forms using webcams potentially. 
+
