@@ -8,3 +8,20 @@
 I found this sketch on OpenProcessing and it is a sketch that generates random faces with different colored shapes on different backgrounds every time the sketch is played. Some of the interactions that the user can have with this sketch are mouse press which not only animates parts of the face but also plays sound. 
 
 Through this sketch, I got to look at the playOscillator() function which allows us to play with frequencies and amplitudes. I also explored the push() and pop() functions, they work together to save and restore the drawing style and transformations of the sketch. This is particularly useful when you want to apply certain transformations or styles to only a part of the sketch without affecting the rest, in this case, these functions are used to shift parts of the face back and forth before and after mouse press. There were a couple of easeOut functions this sketch utilizes, helping to smooth the animations. Something else I found very interesting about this sketch was how based on where you pressed your mouse, the frequency of the sound that plays is determined by the the mouse's horizontal position (mouseX) on the canvas, moving the mouse to the left edge of the canvas sets the frequency to 100 Hz, and moving it to the right edge sets it to 500 Hz while the amplitude is determined by mouseY, max volume at the top of the canvas and min volume at the bottom of the canvas. While looking through the code, I saw the lerp function and remembered using it in one of my old sketches but I kind of forgot what it does. The function is used to find a value between two numbers based on a percentage, commonly used in animation and drawing operations to smoothly transition between values, value1: The first value. value2: The second value. amt: The amount to interpolate between the two values. This is a number between 0.0 and 1.0, where 0.0 gives value1, 1.0 gives value2, and 0.5 gives the midpoint between value1 and value2, depending on which edge of the canvas the mouse is being pressed, the face will also exaggerate towards that side. 
+
+# Week 2
+**Prepare a p5js sketch to display on a big screen**
+
+[ims02-Jiaz](https://editor.p5js.org/jiaying0822/sketches/HVA8tqvW2)
+
+**Description/Comments:**
+
+I also found this sketch on OpenProcessing and similar to the sketch I found for week1, the piece also generates a different sketch every time and originally, the sketch animates the pots and plants very quickly so I decided to increase the wait time between each animation by increasing the sleep() value. I chose this sketch because I really liked the aesthetics with the colors and it was really calming watching the animations of the pots forming and the branches extending out of the pots. I also added a button that would allow the user to make the sketch full screen. This sketch uses a lot of math to draw the lines that eventually form the pots and branches and I would really want to spend more time adjusting and playing around with some of the parameters to understand better the math behind the drawings.  
+
+# Week 3
+**Data**
+
+[ims03-Jiaz](https://editor.p5js.org/jiaying0822/sketches/Ym5U14iSN)
+
+**Description/Comments:**
+
