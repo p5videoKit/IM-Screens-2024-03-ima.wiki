@@ -34,6 +34,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ambra -- [ims03-Ambra](https://editor.p5js.org/AmbraLiu/sketches/Zcv2qHj_6)
 - chlo. -- [ims03-chlo.](https://editor.p5js.org/kg3171/sketches/01Twqt8Ct)
 - Jiaz -- [ims03-Jiaz](https://editor.p5js.org/jiaying0822/sketches/Ym5U14iSN)
+- Polina -- [ims03-paulineium](https://editor.p5js.org/pk2196/sketches/mfF-qYkEJ)
 
 ## Week 02 Homework
 
