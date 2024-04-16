@@ -69,6 +69,8 @@ Original: [p5moExamples photo booth 70](https://editor.p5js.org/jht9629-nyu/sket
 
 My version: [ims04-kara.z](https://editor.p5js.org/karakkzzk/sketches/aD2bqoiLh)
 
+Modified Version2! [ims04-kara.z_ver2](https://editor.p5js.org/karakkzzk/sketches/tqrzTfi_7)
+
 > Comments:
 > * Introduction of Additional Visual Effects:
 > > * In the original setup, the application featured only a slit-scan effect. To expand the visual capabilities and creative possibilities, I added two new effects: 'Pixel-Grid' and 'Mo-Pix-Chip-Grid'. These additions offer users a wider range of options for manipulating visual content, thereby enhancing the application's appeal and usability.
