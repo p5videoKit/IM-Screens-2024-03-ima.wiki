@@ -1,6 +1,6 @@
 ## Week 1
 
-###  "Find a p5js sketch that tickles your fancy"
+###  Find a p5js sketch that tickles your fancy
 
 [ims-01-Ambra](https://editor.p5js.org/AmbraLiu/sketches/SGlTzbJ6R)
 
@@ -8,7 +8,7 @@ I have learned and used the "noise" function in my previous p5 learning class as
 
 ## Week 2
 
-### "Prepare a p5js sketch to display on a big screen"
+### Prepare a p5js sketch to display on a big screen
 
 [ims02-Ambra](https://editor.p5js.org/AmbraLiu/sketches/PxVL3E-QU)
 
@@ -17,9 +17,25 @@ Samuel's works always inspired me about generative art. When I was doing a gener
 
 ## Week3
 
-### "Expand your full screen p5js screen or write/find a new one to use configuration data"
+### Expand your full screen p5js screen or write/find a new one to use configuration data
 
 [ims03-Ambra](https://editor.p5js.org/AmbraLiu/sketches/Zcv2qHj_6)
 
 I added the Screen change action and color change action. It still takes some time. At the beginning I tried to make the color of the main sketch run randomly, each time it restarted will randomly chose a group of sketch color that I gave. I took some time on this step, after it successes, I found because it will randomly change, sometimes you need to try several time to run another color. So I choose to add a color change button. This function is quite different with the randomly change one. I may add more color groups to make this project much more fun. Also, it's still a noise project.
+
+## Week 4
+
+### Final Proposal
+
+* inspiration:
+
+[Shader Using Webcam](https://p5js.org/examples/3d-shader-using-webcam.html)
+[Mandarinizer](https://jackbdu.com/mandarinizer/)
+
+* Concept
+
+I hope to use p5 to achieve the effect of converting the picture into emoji. According to Shader using Webcam, the main colors in the screen can be identified, and different colors will correspond to emojis of the same color, which are presented in the form of pixel blocks, just like the effect of Chinese characters in Mandarinizer.
+
+* Problems 
+
 
