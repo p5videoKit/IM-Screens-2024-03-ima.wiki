@@ -6,5 +6,20 @@
 
 I have learned and used the "noise" function in my previous p5 learning class assignment. But I am not good at programming partials' movement functions. However, this project uses very simple code to make a very harmonious noise work, it may be because he writes the movement code of noise very well. I learned programming mostly by copying other people's code, so I chose this project for learning the noise code.
 
-### Week 2
+## Week 2
+
+### "Prepare a p5js sketch to display on a big screen"
+
+[ims02-Ambra](https://editor.p5js.org/AmbraLiu/sketches/PxVL3E-QU)
+
+Samuel's works always inspired me about generative art. When I was doing a generative art project, I met some issues and difficulties, they were more about ideas and programming. I always have the idea when I try different functions, this process always inspired me. Because I always don't know how to achieve my idea just based on all the functions I know.
+// I edited some code for showing on the Windows screen.
+
+## Week3
+
+### "Expand your full screen p5js screen or write/find a new one to use configuration data"
+
+[ims03-Ambra](https://editor.p5js.org/AmbraLiu/sketches/Zcv2qHj_6)
+
+I added the Screen change action and color change action. It still takes some time. At the beginning I tried to make the color of the main sketch run randomly, each time it restarted will randomly chose a group of sketch color that I gave. I took some time on this step, after it successes, I found because it will randomly change, sometimes you need to try several time to run another color. So I choose to add a color change button. This function is quite different with the randomly change one. I may add more color groups to make this project much more fun. Also, it's still a noise project.
 
