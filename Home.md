@@ -21,6 +21,8 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Polina -- [ims04-paulineium](https://editor.p5js.org/pk2196/sketches/yO5ecOz8m)
 - Ann -- [ims04-ann](https://editor.p5js.org/Anneliselee/sketches/jbAN-fULr)
 - Ambra -- [ims04-ambra](https://editor.p5js.org/AmbraLiu/sketches/WyCUro24N)
+- Isadora -- [ims04-Isadora](https://github.com/p5videoKit/IM-Screens-2024-03-ima/wiki/Isadora)
+
 
 ## Week 03 Homework
 
