@@ -46,6 +46,17 @@ I hope to use p5 to achieve the effect of converting the picture into emoji. Acc
 5. Adoptable to phone.
 5. Extra abilities, as the example from Mandarinizer, it can "mirror", convert the camera, take a picture, change the screen size, and change different color modes. I hope that my project can change the mode of different emoji styles. I will group different emojis for different mode.
 
+## Week 5
+
+### Final Project Progress
+
+* Steps:
+
+1. Capture the webcam feed using p5.js.
+2. Convert the webcam feed into pixels.
+3. Iterate through each pixel and determine its color.
+4. Map the color of each pixel to a corresponding Emoji.
+5. Render the Emojis on the canvas.
 
 
 
