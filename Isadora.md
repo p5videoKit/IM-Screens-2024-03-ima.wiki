@@ -24,5 +24,7 @@ It seems the final project is upon me. I have been thinking about what to do the
 
 Aside from the final project, I am amazed of the different ways you can code and just how specific you need to be. You really do need to give clear step by step instructions to the computer so the code runs well and the sketch is what you like. I think it's really amazing how people code things and it is great that I am learning to do the same. 
 
+**Homework ims05 - Isadora:**
+I have decided to continue with the idea of flowers from last week for my final project. I worked on the code and was able to make the flowers bloom and grow. I am still working on the blowing part. I have some code in a separate document for the draw function and some other functions I think I need but since I don't know where to put them yet in the code, I have them in another place. The project is really fun but the code is a bit difficult for me to understand but I am slowly breaking things down so I can make adjustments that I want to make. I also have figured out how to make the background change from day to night. I'm thinking of adding some stars for when it turns night and I don't know how to make a moon. Maybe I'll just keep a yellowish circle at the top that stays there. I was thinking of making a crescent moon but I haven't figured out how to change the shape yet. Until then, or if I can't, I'll just keep the circle idea I mentioned. I'll update when I have figured some things out or if I change anything about the project.
 
 
