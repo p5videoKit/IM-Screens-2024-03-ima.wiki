@@ -65,9 +65,24 @@ I would say that my plans for this project would be to first develop a basic pho
 
 Updated Link: [ims04-chlo.](https://editor.p5js.org/kg3171/sketches/4sp9J0yL-f)
 
-I decided to choose the photo booth 70 example to work off of. In the code, I first added a button where the user could experience big and small screens as they press the full-screen button. Additionally, the code originally only had the image saved to the canvas. As an improvement, I also created a button so that once it is pressed, the image would directly save onto the computer. This allows for users to not have to take screenshots every time they want to take a picture of the screen.
+I decided to choose the photo booth 70 examples to work off of. In the code, I first added a button where the user could experience big and small screens as they press the full-screen button. Additionally, the code originally only had the image saved to the canvas. As an improvement, I also created a button so that once it is pressed, the image would directly save onto the computer. This allows users to not have to take screenshots every time they want to take a picture of the screen.
 
 **Brief Summary of 4 weeks:**
 Throughout the weeks so far in IMS, I was able to dive deeper into the use of p5, whether that includes the video kit or the p5moLibrary. These few weeks allowed me to understand not just the surface of p5 where we write the code, but all the other possibilities that contribute to it. Additionally, not just p5js itself, we are also taught how to send our work on bigger screens. I had always been curious about the process behind this and was glad to get the opportunity to finally experience it myself. After learning all these new skills, I now have a wider range of possibilities for my projects in the future as I can utilize them. 
 
+----------------------------------------------------
+## Week 5
 
+**status of the final project**
+
+Progress: 
+
+This week I worked on implementing the overall function of the photo booth allowing it to take a total of 4 pictures one at a time and in the end it'll turn into a photo strip the user can save. How my photo booth works so far is that the user can choose the countdown time for when the camera takes each shot as I've realized in the traditional photo booths out in the world right now, there isn't an opportunity for users to decide the time they need. I've only incorporated a few camera filters so far and I might include more in the future, but the user can choose between those as well as the color for the border of the photo strip. Finally, the user can also customize the photo strip by incorporating text (e.g. date the picture was taken). Once the photo is taken the user can save the picture by pressing the save button. There is also audio added to make it not awkward during wait time. 
+
+Problems/Plans:
+
+I haven't explored this feature much, but I'm still not sure about the incorporation of hands-off interactivity and how I'll be able to add that to my photo booth as of now. Thus, my plan for this week would be use explore the interactivity I'm thinking of incorporating as well as work further on the UI of the page as well as the photo strip decoration. Overall I'm looking to experiment more and see how new features could be added. 
+
+Questions:
+
+I think the question I have is how my photo booth can be implemented further. Another question would be how can I let the users see the countdown in text, so they can know beforehand when the picture is going to be taken. 
