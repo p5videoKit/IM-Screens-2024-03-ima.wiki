@@ -75,6 +75,8 @@ Throughout the weeks so far in IMS, I was able to dive deeper into the use of p5
 
 **status of the final project**
 
+[ims05-chlo.](https://editor.p5js.org/kg3171/sketches/wRGzcNFRu)
+
 Progress: 
 
 This week I worked on implementing the overall function of the photo booth allowing it to take a total of 4 pictures one at a time and in the end it'll turn into a photo strip the user can save. How my photo booth works so far is that the user can choose the countdown time for when the camera takes each shot as I've realized in the traditional photo booths out in the world right now, there isn't an opportunity for users to decide the time they need. I've only incorporated a few camera filters so far and I might include more in the future, but the user can choose between those as well as the color for the border of the photo strip. Finally, the user can also customize the photo strip by incorporating text (e.g. date the picture was taken). Once the photo is taken the user can save the picture by pressing the save button. There is also audio added to make it not awkward during wait time. 
