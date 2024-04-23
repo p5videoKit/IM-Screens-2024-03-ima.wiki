@@ -50,6 +50,8 @@ I hope to use p5 to achieve the effect of converting the picture into emoji. Acc
 
 ### Final Project Progress
 
+[Final Project](https://editor.p5js.org/AmbraLiu/sketches/L67rvC4lF)
+
 * Steps:
 
 1. Capture the webcam feed using p5.js.
@@ -58,6 +60,13 @@ I hope to use p5 to achieve the effect of converting the picture into emoji. Acc
 4. Map the color of each pixel to a corresponding Emoji.
 5. Render the Emojis on the canvas.
 
+* Problems:
 
+1. The color check wasn't accurate, and p5 didn't seem to be enough to load my entire program.
+2. I am trying to put it in Visual Studio Code and run it in Browser, I followed the code in my previous project, but it still does not work now:(
+
+* Questions:
+
+How to make it convert different color pixels more accurate? Or is it not testing the color? Any way to achieve it?
 
 
