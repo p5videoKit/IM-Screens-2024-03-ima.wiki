@@ -1,12 +1,20 @@
 Welcome to the IM-Screens-2024-03-ima wiki!
 
+## Week 06 Homework
+
+- status [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/06_review.md#homework-week06)
+
+**Week 06 Homework Links**
+
+- Your NickName -- [Title of homework](Link to your homework sketch named ims06-nickname.)
+
 ## Week 05 Homework
 
 - status [details](https://github.com/p5videoKit/IM-Screens-2024-03-ima/blob/main/weeks/05_proposal.md#homework-week05)
 
 **Week 05 Homework Links**
 
-- Your NickName -- [Title of homework](Link to your homework sketch named ims04-nickname.)
+- Your NickName -- [Title of homework](Link to your homework sketch named ims05-nickname.)
 - kara.z -- [ims05-kara.z](https://github.com/karakkzzk/P5VidKit-FinalProjectRepo-Kara)
 - Isadora -- [ims05-Isadora](https://editor.p5js.org/imf5487/sketches/LQqwfLma6)
 - chlo. -- [ims05-chlo.](https://editor.p5js.org/kg3171/sketches/wRGzcNFRu)
@@ -26,7 +34,6 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ann -- [ims04-ann](https://editor.p5js.org/Anneliselee/sketches/jbAN-fULr)
 - Ambra -- [ims04-ambra](https://editor.p5js.org/AmbraLiu/sketches/WyCUro24N)
 - Isadora -- [ims04-Isadora](https://github.com/p5videoKit/IM-Screens-2024-03-ima/wiki/Isadora)
-
 
 ## Week 03 Homework
 
