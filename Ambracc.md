@@ -51,7 +51,8 @@ I hope to use p5 to achieve the effect of converting the picture into emoji. Acc
 ### Final Project Progress
 
 [Final Project](https://editor.p5js.org/AmbraLiu/sketches/L67rvC4lF)
-[Reference ](https://github.com/jackbdu/mandarinizer/tree/gh-pages)
+
+[Reference Repository](https://github.com/jackbdu/mandarinizer/tree/gh-pages)
 
 * Steps:
 
