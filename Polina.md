@@ -25,5 +25,7 @@ Resources:
 
 ### Week 05 -- Final Project Progress
 
+[ims05-paulineium](https://editor.p5js.org/pk2196/sketches/JU7KZlsY1)
+
 This week I've been working on my p5 sketch: I've adjusted my original idea a little bit and decided to work with particles based on an image. I found that the technique works best with black-and-white images so that is what I chose to work with. I have a few other options available to see what fits best. Currently, the image is also vertical and the sketch doesn't have the fullscreen option, because it would still be fixed to the image size, so I am trying to work around that. 
-I made the sketch rasterize the image and currently, it reacts to a user's mouse movement for tiles changing the size. I am keeping the fact that it's meant to be displayed on a big screen in mind, so I might replace this interaction with hand movement instead. The next thing on my agenda is to research the ml library to see if it could works with hand gestures instead.
+I made the sketch rasterize the image and currently, it reacts to a user's mouse movement for tiles changing the size. I am keeping the fact that it's meant to be displayed on a big screen in mind, so I might replace this interaction with hand movement instead. The next thing on my agenda is to research the ml library to see if it could work with hand gestures instead.
