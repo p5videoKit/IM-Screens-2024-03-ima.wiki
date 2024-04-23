@@ -114,4 +114,14 @@ Figma Sketch Link: [Link](https://www.figma.com/file/GpHstNJSqj2o39VdnDC7du/P5Vi
 
 GitRepo Link: [Link](https://github.com/karakkzzk/P5VidKit-FinalProjectRepo-Kara)
 
+## Updated Final Project
 
+### Proposal: Utilizing ml5.js for Hand Gesture Controlled Abstract Visuals
+
+The integration of intuitive interfaces in digital media is a burgeoning field, enhancing user interaction through innovative methods. This project proposes the use of ml5.js, a user-friendly machine learning library built on TensorFlow.js, to create a real-time hand gesture recognition system. This system will control abstract visual elements, providing an immersive and interactive experience for users. The application will enable users to manipulate visuals on a screen through simple hand movements, bridging the gap between traditional input devices and gesture-based interaction.
+
+### Resources
+
+[Mr Bean regression](https://editor.p5js.org/AndreasRef/sketches/4K_YGuMik)
+
+[Handpose_Webcam](https://editor.p5js.org/ml5/sketches/Handpose_Webcam)
