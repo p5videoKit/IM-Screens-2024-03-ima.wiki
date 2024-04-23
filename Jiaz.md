@@ -31,6 +31,7 @@ For this week’s sketch, I found this sketch of a monkey typewriting on a lapto
 **video and cloud data**
 
 [ims-04-Jiaz](https://editor.p5js.org/jiaying0822/sketches/BvzFvhVD3)
+
 For this sketch, I tried adding a fullscreen button to the photo booth sketch that was part of the p5moExamples, while I was able to get it so that when the fullscreen button is clicked the sketch becomes fullscreen, I did have a lot of trouble with having the video size enlarge when the sketch is in fullscreen. Whenever in fullscreen mode, the video just freezes and I am not too sure why. 
 
 **Final Project Idea**: 
