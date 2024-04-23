@@ -30,6 +30,9 @@ For this week’s sketch, I found this sketch of a monkey typewriting on a lapto
 # Week 4
 **video and cloud data**
 
+[ims-04-Jiaz](https://editor.p5js.org/jiaying0822/sketches/BvzFvhVD3)
+For this sketch, I tried adding a fullscreen button to the photo booth sketch that was part of the p5moExamples, while I was able to get it so that when the fullscreen button is clicked the sketch becomes fullscreen, I did have a lot of trouble with having the video size enlarge when the sketch is in fullscreen. Whenever in fullscreen mode, the video just freezes and I am not too sure why. 
+
 **Final Project Idea**: 
 
 For my final project I hope to develop a digital journal where I and/or my users can upload and take pictures or videos of some of their favorite memories and have a space to write about that memory just like how one would for an actual journal. I might want to explore different filters or interactions where the user can place stickers and decorations around the image of their choice by clicking on the screen. I am also thinking that with every new image or video addition, it will update the current video that is playing on the screen, which will essentially be a video of the current collection transitioning into the next image/video (something like a slideshow that will be looped?)There can be buttons to pause and resume the slideshow and for the user to revisit their written journal of that particular memory. 
