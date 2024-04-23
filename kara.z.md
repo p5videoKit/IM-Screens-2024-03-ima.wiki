@@ -112,5 +112,6 @@ Sketched out & iterated UI Draft based on need and function.
 
 Figma Sketch Link: [Link](https://www.figma.com/file/GpHstNJSqj2o39VdnDC7du/P5VidKit_UIDraft?type=design&node-id=0%3A1&mode=design&t=NrS2DwKRLmZyn86E-1)
 
+GitRepo Link: [Link](https://github.com/karakkzzk/P5VidKit-FinalProjectRepo-Kara)
 
 
