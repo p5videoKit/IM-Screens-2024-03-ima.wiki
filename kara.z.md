@@ -104,3 +104,13 @@ This course pushed me to not only refresh those skills but also to significantly
 
 Beyond the technical skills, these weeks have broadened my perspective on the potential applications of interactive screens. The idea of creating installations that can engage the public in real-time, transforming passive observers into active participants, is incredibly inspiring. This has sparked numerous ideas for future projects, particularly in how such technologies can be used for educational and social initiatives.
 
+# W5
+
+## Progress on Final Project:
+
+Sketched out & iterated UI Draft based on need and function.
+
+Figma Sketch Link: [Link](https://www.figma.com/file/GpHstNJSqj2o39VdnDC7du/P5VidKit_UIDraft?type=design&node-id=0%3A1&mode=design&t=NrS2DwKRLmZyn86E-1)
+
+
+
