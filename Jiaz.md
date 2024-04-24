@@ -42,3 +42,7 @@ For my final project I hope to develop a digital journal where I and/or my users
 
 In terms of plans, I would like to first have a sketch of how I would like the user interface to look and also take a look at similar examples that others might have done and trying to build a prototype of the basic idea by next week. I would also like to get some user testing and feedback once I have most of the project done so I can make some tweaks and changes. 
 
+# Week 5
+
+
+
