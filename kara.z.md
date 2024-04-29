@@ -125,3 +125,13 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
 [Mr Bean regression](https://editor.p5js.org/AndreasRef/sketches/4K_YGuMik)
 
 [Handpose_Webcam](https://editor.p5js.org/ml5/sketches/Handpose_Webcam)
+
+## Final Project Progress Update Log
+
+### Log 1
+
+* Reference visuals found and modified
+* * “noPersp01” by KomaTebe [Link](http://openprocessing.org/sketch/1271843)
+* * “tw_moebius” by KomaTebe [Link](http://openprocessing.org/sketch/1605344)
+
+* Learned HandPose source code on ml5's website
