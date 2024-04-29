@@ -187,11 +187,9 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
   `padding: 0;`
   `background-color: white;`
 `}`
-
 `canvas {`
   `display: block;`
 `}`
-
 `h1, p.credit{`
   `margin-block-start: 0px;`
   `margin-block-end: 0px;`
