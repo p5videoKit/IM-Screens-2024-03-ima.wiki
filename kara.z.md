@@ -174,4 +174,37 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
 
 ### Log 2
 
+**Attempt 1:** [MySketch v1](https://editor.p5js.org/karakkzzk/sketches/f8S6e7DSk)
+* What I did:
+  * Added the default visual adapted from “tw_moebius” by KomaTebe [Link](http://openprocessing.org/sketch/1605344)
+  * Added User Interface & style.css adapted from [Rock, Paper, Scissors with Handpose and KNN](https://editor.p5js.org/tlsaeger/sketches/xL2DrkcEb)
+    * style.css
+      `*{
+  font-family: sans-serif;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: white;
+}
+
+canvas {
+  display: block;
+}
+
+h1, p.credit{
+  margin-block-start: 0px;
+  margin-block-end: 0px;
+  margin: 10px 10px;
+}
+h1{
+  margin-bottom: 2px;
+}
+p.credit{
+  font-size: 1.2em;
+  margin-top: 2px;
+}
+a:visited{
+  color: blue;
+}`
 
