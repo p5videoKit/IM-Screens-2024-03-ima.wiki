@@ -236,5 +236,19 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
   * Added the NEW visual adapted from “noPersp01” by KomaTebe [Link](http://openprocessing.org/sketch/1271843)
   * Added a FULL SCREEN Button - but the fonts are not consistent in this version so i changed it in the style sheet on my next version
   * Tried to use a gesture to draw new visual but failed.
+    * I tried to use the finger pointing up gesture to draw the new visuals but it did not work, so I changed it in my next iteration.
+    * My Codes: `if (indexTip[1] < middleTip[1] - 50) { `
+            `currentVisual = "newVisual";`
+        `} else {`
+            `currentVisual = "moebius";`
+        `}`
+* **My Next Steps**
+  * Try to figure out how to draw the new visuals
 
+### Log 4
 
+* **I did not save the TOO MANY attempts but I did the following**
+  * I switched to the Scissor gesture to draw the new visuals, it works a bit better but sometimes when i was just trying to perform the zoom in and out function it will trigger the draw new visual function
+  * I fixed the fullscreen button's UI design so that it will match the other one and overall pleasure for my (and users') eyes
+  * I changed the background color and lighting settings to make the two visuals consistent, that way when it transitions between the two it will not seem glitchy and unpleasant
+  * I also added a window resize function for the fullscreen function
