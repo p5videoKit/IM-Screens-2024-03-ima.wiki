@@ -128,10 +128,10 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
 
 ## Final Project Progress Update Log
 
-### Log 1
+**### Log 1**
 
 * Reference visuals found and modified
-* * “noPersp01” by KomaTebe [Link](http://openprocessing.org/sketch/1271843)
-* * “tw_moebius” by KomaTebe [Link](http://openprocessing.org/sketch/1605344)
+  * “noPersp01” by KomaTebe [Link](http://openprocessing.org/sketch/1271843)
+  * “tw_moebius” by KomaTebe [Link](http://openprocessing.org/sketch/1605344)
 
 * Learned HandPose source code on ml5's website
