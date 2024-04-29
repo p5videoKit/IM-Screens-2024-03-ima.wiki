@@ -205,8 +205,8 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
 `a:visited{`
   `color: blue;`
 `}`
-  * Added Zoom in&out function - IT WORKED!
-`function detectGestures() {`
+  * Added Zoom in&out function - IT WORKED! - I tweaked it a couple times but i didn't log it
+    * My Codes: `function detectGestures() {`
     `if (predictions.length > 0) {`
         `const indexTip = predictions[0].landmarks[8]; // Index finger tip`
         `const middleTip = predictions[0].landmarks[12]; // Middle finger tip`
