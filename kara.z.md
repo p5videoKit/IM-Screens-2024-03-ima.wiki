@@ -175,7 +175,7 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
 ### Log 2
 
 **Attempt 1:** [MySketch v1](https://editor.p5js.org/karakkzzk/sketches/f8S6e7DSk)
-* What I did:
+* **What I did**
   * Added the default visual adapted from “tw_moebius” by KomaTebe [Link](http://openprocessing.org/sketch/1605344)
   * Added User Interface & style.css adapted from [Rock, Paper, Scissors with Handpose and KNN](https://editor.p5js.org/tlsaeger/sketches/xL2DrkcEb)
     * style.css
@@ -224,3 +224,17 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
         `zoom = constrain(zoom, 1, 2); // Limit the zoom level between 1 (min) and 2 (max)`
     `}`
 `}`
+* **My Next Steps**
+  * Add in the other visual
+  * Figure out a way to make the transition smooth between the two
+  * Tweak the two to make the background color / lighting consistent
+
+### Log 3
+
+**Attempt 2:** [MySketch v2](https://editor.p5js.org/karakkzzk/sketches/VvAEyeQ0l)
+* **What I did**
+  * Added the NEW visual adapted from “noPersp01” by KomaTebe [Link](http://openprocessing.org/sketch/1271843)
+  * Added a FULL SCREEN Button - but the fonts are not consistent in this version so i changed it in the style sheet on my next version
+  * Tried to use a gesture to draw new visual but failed.
+
+
