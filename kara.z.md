@@ -205,3 +205,22 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
 `a:visited{`
   `color: blue;`
 `}`
+  * Added Zoom in&out function - IT WORKED!
+`function detectGestures() {`
+    `if (predictions.length > 0) {`
+        `const indexTip = predictions[0].landmarks[8]; // Index finger tip`
+        `const middleTip = predictions[0].landmarks[12]; // Middle finger tip`
+        `// Log for debugging - check in the browser console`
+        `console.log("Index Y:", indexTip[1], "Middle Y:", middleTip[1]);`
+        `// Assuming you want the index finger significantly higher than the middle finger`
+        `if (indexTip[1] < middleTip[1] - 50) {  // You might need to adjust this threshold`
+            `currentVisual = "newVisual";`
+        `} else {`
+            `currentVisual = "moebius";`
+        `}`
+        `// Map the distance so that a larger distance results in a larger zoom`
+        `let distance = dist(indexTip[0], indexTip[1], middleTip[0], middleTip[1]);`
+        `zoom = map(distance, 20, 200, 1, 2); // Zoom in when distance increases`
+        `zoom = constrain(zoom, 1, 2); // Limit the zoom level between 1 (min) and 2 (max)`
+    `}`
+`}`
