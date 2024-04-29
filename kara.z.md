@@ -252,3 +252,31 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
   * I fixed the fullscreen button's UI design so that it will match the other one and overall pleasure for my (and users') eyes
   * I changed the background color and lighting settings to make the two visuals consistent, that way when it transitions between the two it will not seem glitchy and unpleasant
   * I also added a window resize function for the fullscreen function
+
+### Log 5
+
+**Attempt No.I CANNOT COUNT:** [MySketch v3](https://editor.p5js.org/karakkzzk/sketches/ZnlZtj9cO)
+
+* **What I did**
+  * The draw new visual function worked this time - I also encountered an error where I will have to keep the gesture for the new visual to stay on the screen without changing back and I realized the problem is with the logic so I fixed it.
+  * The Zoom in and out function works pretty well this time.
+* **My Next Steps**
+  * I want it to switch back to the default visual with another gesture.
+
+### Log 6
+
+**My Final Iteration!!** [Kara_Final](https://editor.p5js.org/karakkzzk/sketches/2ruTzbg66)
+
+* **What I did**
+  * It took me a few attempts to figure what sets of gestures i should use for drawing the new visual and the default visual without the two affecting each's performance - and I finally landed on the palm up and down gestures, and used the orientation of index finger and alm to do it.
+    * I also tried thumb up and down function but it will affect the zoom in and out function so I gave up on this.
+    * I also tried adding thresholds for how many frames the gesture should hold before the function draws but it didn't work very well so I also did not move forward with this.
+  * I changed the instructions to make it more clear to the users.
+  * Also other small tweakings to make it more fun and pleasant. AND There goes my final project!!
+
+* **What I wish to do after the class ends **
+  * I felt like there are more potentials to the hand pose controls than what I am doing right now (of course) and I wish to dig into it more.
+  * Keep iterating on this to make it more smooth and add in more visuals and try out other ways to switch or play with the visuals or animations.
+  * Keep learning ml5 it's fun.
+ 
+## Thanks for the amazing semester I learned a lot!
