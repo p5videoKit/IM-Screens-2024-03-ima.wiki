@@ -153,3 +153,25 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
       * `function rockPressed() {`
   `addExample('rock');`
 `}`
+    * **Real-Time Prediction:** The system classifies hand gestures on the fly and provides instant feedback by displaying the corresponding emoji.
+      * `function classify() {`
+  `knnClassifier.classify(predictionArray, (err, result) => {`
+    `outputLabel = result.label === 'rock' ? '👊' : result.label === 'scissors' ? '✌️' : '🖐';`
+  `});`
+`}`
+    * **User Feedback and Instructions:** The application provides instructions if no hand is detected in the camera's view, guiding users for better interaction.
+      * `else {`
+  `warning = "Please bring your hand into the frame and strike a pose.";`
+`}`
+    * **Visual Feedback:** It visually represents the keypoints detected on the user's hand, helping users understand how the model interprets their gestures.
+      * `function drawKeypoints() {`
+  `predictions.forEach(prediction => {`
+    `prediction.landmarks.forEach(keypoint => {`
+      `ellipse(keypoint[0], keypoint[1], 10, 10);`
+    `});`
+  `});`
+`}`
+
+### Log 2
+
+
