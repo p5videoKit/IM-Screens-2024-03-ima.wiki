@@ -149,3 +149,7 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
   * [Rock, Paper, Scissors with Handpose and KNN](https://editor.p5js.org/tlsaeger/sketches/xL2DrkcEb)
     * **Interactive Machine Learning:** Users train the k-Nearest Neighbors (kNN) classifier by providing hand gestures as input, which the model uses to learn and classify gestures like rock, paper, and scissors.
       * `let knnClassifier = ml5.KNNClassifier();`
+    * **Dynamic Data Collection:** The example demonstrates how to collect data in real-time from the user. Users add training data by performing gestures in front of the webcam and pressing corresponding buttons.
+      * `function rockPressed() {`
+  `addExample('rock');`
+`}`
