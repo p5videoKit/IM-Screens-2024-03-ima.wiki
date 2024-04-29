@@ -135,3 +135,14 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
   * “tw_moebius” by KomaTebe [Link](http://openprocessing.org/sketch/1605344)
 
 * Learned HandPose source code on ml5's website
+  * [HandPose](https://learn.ml5js.org/#/reference/handpose)
+
+* Researched examples of Hand Pose Controls
+  * [Mr Bean regression](https://editor.p5js.org/AndreasRef/sketches/4K_YGuMik)
+  * [Handpose_Webcam](https://editor.p5js.org/ml5/sketches/Handpose_Webcam)
+> **Event-Driven Programming:** The use of the .on("predict", callback) method demonstrates an event-driven programming style. This method sets up an event listener that updates the predictions array every time new hand pose data is available.
+> Manipulation of Global Variables: The predictions variable is used globally to store the hand pose data from the handpose model.
+> **Interfacing with Hardware:** The example illustrates how to interface with hardware components (like a webcam) using createCapture(VIDEO) and process this input through a machine learning model. This is important for applications that require direct interaction with hardware sensors.
+> **Graphics and Visualization:** Drawing keypoints on the canvas using the ellipse function teaches basic techniques for visualizing data points.
+> **User Interface Manipulation:** By hiding the original video feed and displaying only the canvas (video.hide()).
+> **Asynchronous Loading and Initialization:** The modelReady callback function, which logs "Model ready!", indicates model loading copleted. 
