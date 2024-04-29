@@ -146,3 +146,6 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
     * **Graphics and Visualization:** Drawing keypoints on the canvas using the ellipse function teaches basic techniques for visualizing data points.
     * **User Interface Manipulation:** By hiding the original video feed and displaying only the canvas (video.hide()).
     * **Asynchronous Loading and Initialization:** The modelReady callback function, which logs "Model ready!", indicates model loading copleted. 
+  * [Rock, Paper, Scissors with Handpose and KNN](https://editor.p5js.org/tlsaeger/sketches/xL2DrkcEb)
+    * **Interactive Machine Learning:** Users train the k-Nearest Neighbors (kNN) classifier by providing hand gestures as input, which the model uses to learn and classify gestures like rock, paper, and scissors.
+      * `let knnClassifier = ml5.KNNClassifier();`
