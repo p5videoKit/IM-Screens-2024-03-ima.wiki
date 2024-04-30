@@ -95,6 +95,7 @@ I think the question I have is how my photo booth can be implemented further. An
 **Final project**
 
 [PhotoBooth - IMS](https://editor.p5js.org/kg3171/sketches/7bTAzOws8)
+[Final Slides](https://docs.google.com/presentation/d/1NJ9jW1yeroKl5-Artgpyv0JIPfQSKauvNYvHuwlFAb0/edit?usp=sharing)
 
 For my final project, I ended up creating a photo booth like the ones you get to see outside in the real world. Though the overall structure is the same, I added some functionality that enhances its usability of to be more easily used. The photo booth I created provides the users with more choices they can make and control. Through user testing, I got the feedback that timing was an issue in typical photo booths. Thus, in order to improve on this, I added a drop-down menu that allows the users to choose however much time would like. Other customization like self-inputted text, as well as the color of the border, and filter style could be chosen by the user. 
 
