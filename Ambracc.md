@@ -71,4 +71,9 @@ I hope to use p5 to achieve the effect of converting the picture into emoji. Acc
 
 How to make it convert different color pixels more accurate? Or is it not testing the color? Any way to achieve it?
 
+## Week 6
+
+### Final Project "Emojising"
+
+[Final Project "Emojising"](https://ambraaaliu.github.io/IM-Screens/Emojising/)
 
