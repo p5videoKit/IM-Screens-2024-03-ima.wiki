@@ -77,3 +77,7 @@ How to make it convert different color pixels more accurate? Or is it not testin
 
 [Final Project "Emojising"](https://ambraaaliu.github.io/IM-Screens/Emojising/)
 
+[Simple Presentation] (https://docs.google.com/presentation/d/1pupY4S83TaJ-fx-wPxz7Rbravq9Osx53g0303iEBn7A/edit?usp=sharing)
+
+
+
