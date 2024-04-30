@@ -88,3 +88,16 @@ I haven't explored this feature much, but I'm still not sure about the incorpora
 Questions:
 
 I think the question I have is how my photo booth can be implemented further. Another question would be how can I let the users see the countdown in text, so they can know beforehand when the picture is going to be taken. 
+
+----------------------------------------------------
+## Week 6
+
+**Final project**
+
+[PhotoBooth - IMS](https://editor.p5js.org/kg3171/sketches/7bTAzOws8)
+
+For my final project, I ended up creating a photo booth like the ones you get to see outside in the real world. Though the overall structure is the same, I added some functionality that enhances its usability of to be more easily used. The photo booth I created provides the users with more choices they can make and control. Through user testing, I got the feedback that timing was an issue in typical photo booths. Thus, in order to improve on this, I added a drop-down menu that allows the users to choose however much time would like. Other customization like self-inputted text, as well as the color of the border, could be chosen by the user. 
+
+Last week, what I changed was the emojis that I had structured in a line in the middle, but now they are randomly selected from an array and spread throughout the photo strip. An improvement I made is the incorporation of the start-over button that allows users to try over again without having to reload the page. I would say the main goal of my final project is to portray a sense of connectedness through the sharing of the photo booth. In order to achieve this, I went for a fun theme that would allow users to be more drawn. 
+
+Next steps?: I would say my goal for the next step is to incorporate images that users are able to drag into the photo strip as decoration. Along with that, right now the photo strip just directly saves to the computer but in the future, I hope to include a function where users can type their email or phone number and the pictures will get sent to them. 
