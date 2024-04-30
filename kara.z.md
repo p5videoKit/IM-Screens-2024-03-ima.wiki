@@ -274,7 +274,7 @@ The integration of intuitive interfaces in digital media is a burgeoning field, 
   * I changed the instructions to make it more clear to the users.
   * Also other small tweakings to make it more fun and pleasant. AND There goes my final project!!
 
-* **What I wish to do after the class ends **
+* **What I wish to do after the class ends**
   * I felt like there are more potentials to the hand pose controls than what I am doing right now (of course) and I wish to dig into it more.
   * Keep iterating on this to make it more smooth and add in more visuals and try out other ways to switch or play with the visuals or animations.
   * Keep learning ml5 it's fun.
