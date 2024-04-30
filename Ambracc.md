@@ -79,5 +79,6 @@ How to make it convert different color pixels more accurate? Or is it not testin
 
 [Simple Presentation](https://docs.google.com/presentation/d/1pupY4S83TaJ-fx-wPxz7Rbravq9Osx53g0303iEBn7A/edit?usp=sharing)
 
+[Github](https://github.com/Ambraaaliu/IM-Screens/tree/main/Emojing)
 
 
