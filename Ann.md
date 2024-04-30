@@ -85,3 +85,8 @@ a few failed attempts:
 https://editor.p5js.org/Anneliselee/sketches/6Y5W_ft06
 
 https://editor.p5js.org/Anneliselee/sketches/-eFYPRA50
+
+### Week 6
+### Final Project
+
+https://editor.p5js.org/Anneliselee/sketches/wGoASExM_
