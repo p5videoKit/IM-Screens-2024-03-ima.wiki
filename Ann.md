@@ -89,5 +89,7 @@ https://editor.p5js.org/Anneliselee/sketches/-eFYPRA50
 ### Week 6
 ### Final Project
 
-[https://editor.p5js.org/Anneliselee/sketches/wGoASExM_](https://editor.p5js.org/Anneliselee/sketches/wGoASExM_)
+**Interactive Galaxy**
+
+[FINAL PROJECT LINK](https://editor.p5js.org/Anneliselee/sketches/wGoASExM_)
 
