@@ -33,3 +33,7 @@ I made the sketch rasterize the image and currently, it reacts to a user's mouse
 ### Week 06 -- Final Project 🦾
 
 https://editor.p5js.org/pk2196/sketches/9EiCMF9cV
+
+I deviated from my original idea quite a bit but kept the concept of working with images and their rasterization. It's a visually appealing process to me and it helped that I worked with something similar previously using open processing. The sketch essentially creates an animated graphics display where two images are combined in a tiling process, with each tile's content and size determined by sine wave functions. I'm also using p5.Graphics to draw into an off-screen graphics buffer (ref. https://p5js.org/reference/#/p5/createGraphics). I also uploaded an external typeface to put on top of the animation.
+My recent trip to Japan inspired the project, and I'm using two images, one of which is a famous painting "The Great Wall off Kanagawa'. During my final project check-in, I had a different image that used a mouse interaction for the scaling of the tiles. We talked a bit about how I could use several images and store them in an array to move between for a rasterized animation. I was trying that out at first but then found I was not too fond of the way they were not blending in seamlessly, so I did some research and ended up storing them separately in buffers. The final animation put 4 graphic objects together and applies a blue tint for a matched aesthetic. 
+Thank you for a great semester!
