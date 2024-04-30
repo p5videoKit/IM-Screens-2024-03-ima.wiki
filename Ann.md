@@ -94,3 +94,6 @@ https://editor.p5js.org/Anneliselee/sketches/-eFYPRA50
 
 [FINAL PROJECT LINK](https://editor.p5js.org/Anneliselee/sketches/wGoASExM_)
 
+[Poster Link](https://www.canva.com/design/DAGD4M4xkQk/iKyQjnkzwvnPaIYzwOq1pA/edit?utm_content=DAGD4M4xkQk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+Within this project, I wanted to explore the concept of interconnectedness through the representation of stars emerging with each facial detection in a galaxy. The project underscores the intrinsic link between human existence and nature. I wanted to express how the complex system of the galaxy is similar to the connections between humans. The colorful stars and moving particles help us see and hear how our environment affects us. This project aims to make us think more deeply about how our personal stories fit into the bigger picture of the universe. It highlights how amazing and important it is that we're all connected in this huge universe.
