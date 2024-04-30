@@ -81,4 +81,4 @@ How to make it convert different color pixels more accurate? Or is it not testin
 
 [Github](https://github.com/Ambraaaliu/IM-Screens/tree/main/Emojing)
 
-
+Still working on documentation...
