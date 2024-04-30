@@ -13,6 +13,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ann -- [Interactive_Galaxy](https://editor.p5js.org/Anneliselee/sketches/wGoASExM_)
 - chlo. -- [PhotoBooth - IMS](https://editor.p5js.org/kg3171/sketches/7bTAzOws8)
 - Polina -- [FInal Project](https://editor.p5js.org/pk2196/sketches/9EiCMF9cV)
+- Jiaz -- [ims06-Jiaz](https://editor.p5js.org/jiaying0822/sketches/D9CuGjBf64)
 
 ## Week 05 Homework
 
