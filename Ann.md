@@ -86,8 +86,9 @@ https://editor.p5js.org/Anneliselee/sketches/6Y5W_ft06
 
 https://editor.p5js.org/Anneliselee/sketches/-eFYPRA50
 
-### Week 6
-### Final Project
+## Week 6
+
+###  Final Project
 
 **Interactive Galaxy**
 
