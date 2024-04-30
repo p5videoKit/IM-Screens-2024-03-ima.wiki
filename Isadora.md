@@ -32,4 +32,8 @@ I have decided to continue with the idea of flowers from last week for my final 
 
 Update: There maybe a way for the background to change but still haven't figured out how to make the flower petals blow off the flower and go to the left of the page. Might have a draw flower in a different way.
 
+**Homework ims06 - Isadora:**
 
+sketch link: https://editor.p5js.org/imf5487/sketches/Z8XfIhlSf
+
+I have done a lot of work this past week. A lot of changes were made. I changed my final project from the spring and flowers idea to shooting stars. I just wasn't able to figure out how to make the flower petals come off and float away so I thought it would be best to scrap the idea and do something else. Had less than a week to finish this new project and I found a bunch of challenges that honestly made me feel a bit frustrating and a few ideas also had to be changed. I enjoyed working on it non the less because it was exciting when things worked out and it was fun to put together things I learned in the previous weeks into this project. I also added things I didn't use before like sound! I wanted to use a picture but when I put the sketch to full screen, the picture was in the middle of the screen and I could not figure out how to fix that so in the end I had to remove the cute bunny I found. My project does feel a bit plain to me but considering my skill level and the time frame, I think I did well. I will come back to this when I can because it's like my baby. I want to keep seeing what else I can do like make the shooting stars change color or the stars be random colors every regeneration. I enjoyed this project and putting what I learned from my previous sketches into this sketch. I hope others find it cute as well.
