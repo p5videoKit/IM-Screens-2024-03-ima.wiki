@@ -12,6 +12,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 - Ambra -- [Emojing](https://ambraaaliu.github.io/IM-Screens/Emojing/)
 - Ann -- [Interactive_Galaxy](https://editor.p5js.org/Anneliselee/sketches/wGoASExM_)
 - chlo. -- [PhotoBooth - IMS](https://editor.p5js.org/kg3171/sketches/7bTAzOws8)
+- Polina -- [FInal Project](https://editor.p5js.org/pk2196/sketches/9EiCMF9cV)
 
 ## Week 05 Homework
 
