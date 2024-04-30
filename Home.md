@@ -8,6 +8,7 @@ Welcome to the IM-Screens-2024-03-ima wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims06-nickname.)
 - kara.z -- [GestureControlledVisuals_Kara_Final](https://editor.p5js.org/karakkzzk/sketches/2ruTzbg66)
+- Isadora -- [ims06-Isadora](https://editor.p5js.org/imf5487/sketches/Z8XfIhlSf)
 
 ## Week 05 Homework
 
