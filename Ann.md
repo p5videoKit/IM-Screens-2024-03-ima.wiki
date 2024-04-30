@@ -56,3 +56,32 @@ I now need to create a separate file for the galaxy and try to combine the two f
     - making the star unique for each person, once I figure out how to have the webcam detect multiple faces
 - How can I make the galaxy unique to me?
 - What are some extra features I can add on?
+
+
+## Week 5
+
+### Final Project Progress 1
+
+I made a basic spiral artwork last week, and this week I wanted to make it more like to a galaxy or star system by adding more elements to it. I added audio reactivity to make it more interactive, but because it was so complicated to create, it was a feature that took significant time. The most challenging part was that the particles were not spreading evenly. so I spent a lot of time studying different tutorials and references. The particles seemed to only spread to its left side, and not to the right side.
+
+Realizing the complexity of combining multiple elements in one sketch, I decided to work on the audio-reactive particle system separately first. Using this method helped me better organize the code by allowing me to concentrate on each component separately. I found overlapping and unnecessary lines in the code, which led to conflicts in the sketch and poor performance.
+
+https://editor.p5js.org/Anneliselee/sketches/tPrLayxgm
+
+After cleaning up the code and addressing the errors, I merged the two artworks together to create the final piece. This iterative process not only improved the performance of the sketch but also enhanced its visual and interactive aspects.
+
+https://editor.p5js.org/Anneliselee/sketches/ZhPICG6wp
+
+### Final Project Progress 2
+
+In the next phase, I worked on the face tracking component, which presented the most significant challenge due to difficulties with the built-in face tracker's performance. Although the code seemed to be correct, my MacBook webcam was having trouble recognizing faces. It would recognize for around 5 second, and a little bit of movement made it hard for the webcam to catch up.
+
+Once I combined all three components (face tracking, white star spiral, audio reactive particles) together, the code still seemed to cause so many errors. After a while of debugging the code, I realized it was because of the different versions of packages that I used in the project. At this point in the project, I had accumulated multiple duplicates of sketches, and had lost track of which sketches I was actively working on, as well as which sketches had correct or incorrect lines of code. 
+
+I systemically sorted through unnecessary lines of codes and organized my workspace, eventually, resolving all error messages. Although there were no errors in the sketch, the face tracker still had difficulty recognizing any types of human faces. I came to the conclusion that having a clean background and standing not too close to the camera gave the best results.
+
+a few failed attempts:
+
+https://editor.p5js.org/Anneliselee/sketches/6Y5W_ft06
+
+https://editor.p5js.org/Anneliselee/sketches/-eFYPRA50
