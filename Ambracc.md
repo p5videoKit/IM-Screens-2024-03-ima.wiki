@@ -81,7 +81,7 @@ How to make it convert different color pixels more accurate? Or is it not testin
 
 [Github](https://github.com/Ambraaaliu/IM-Screens/tree/main/Emojing)
 
-# Phase 1
-# Phase 2
-# Phase 3
-# Phase 4
+* Phase 1
+* Phase 2
+* Phase 3
+* Phase 4
